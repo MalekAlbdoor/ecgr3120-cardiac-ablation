@@ -45,3 +45,15 @@ python scripts/m5_system.py             # full chain swept over angle and field 
 | `scripts/` | Milestone drivers (`m0_warmup.py` is the kit's ungraded warm-up) |
 | `tests/` | The 29 acceptance tests from the starter kit |
 | `figures/` | Figures produced by the scripts |
+
+## Bonus extensions (branch `extensions`)
+
+Four extensions from the handout, in `emlab/extensions.py` with a driver script each
+and 8 extra tests in `tests/test_extensions.py`:
+
+```bash
+python scripts/ext1_three_axis.py       # three orthogonal Helmholtz pairs: any direction, authority map
+python scripts/ext2_irrigated.py        # irrigated electrode, bioheat equation, 100 C limit
+python scripts/ext3_inductance.py       # coil inductance and supply voltage to slew the field in 100 ms
+python scripts/ext4_flexible_shaft.py   # flexible-beam shaft: tip trajectory
+```
