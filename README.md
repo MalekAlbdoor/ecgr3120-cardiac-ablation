@@ -7,7 +7,9 @@ An end-to-end Python model of a remote-navigation catheter system: coil field
 (Biot–Savart), torque on the tip magnet, coil heat and force, and RF current in
 tissue (finite-volume Laplace solver), chained into a design sweep.
 
-Video demonstration: https://youtu.be/fR5ziHkK4yU
+Report (PDF): https://github.com/MalekAlbdoor/ecgr3120-cardiac-ablation/blob/main/report/ECGR3120_Project_Report.pdf
+
+Video demonstration: https://youtu.be/6mxptw1X1tk
 
 ## Run it
 
@@ -45,6 +47,7 @@ python scripts/m5_system.py             # full chain swept over angle and field 
 | `scripts/` | Milestone drivers (`m0_warmup.py` is the kit's ungraded warm-up) |
 | `tests/` | The 29 acceptance tests from the starter kit |
 | `figures/` | Figures produced by the scripts |
+| `report/` | The final project report (PDF) |
 
 ## Bonus extensions (branch `extensions`)
 
