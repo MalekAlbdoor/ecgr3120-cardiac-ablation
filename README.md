@@ -30,7 +30,7 @@ python scripts/m1_navigation_field.py   # Helmholtz field, uniformity, segment c
 python scripts/m2_steering.py           # force/torque on the tip, commanded vs achieved angle
 python scripts/m3_coil_budget.py        # resistance, dissipation, coil attraction, cooling
 python scripts/m4_tissue.py             # impedance, power split, lesion, grid refinement
-python scripts/m5_system.py             # full chain swept over angle and field (about 1 min)
+python scripts/m5_system.py             # full chain swept over angle and field (a few seconds)
 ```
 
 ## Layout
