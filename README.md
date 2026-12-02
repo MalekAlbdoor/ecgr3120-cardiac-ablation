@@ -7,7 +7,7 @@ An end-to-end Python model of a remote-navigation catheter system: coil field
 (Biot–Savart), torque on the tip magnet, coil heat and force, and RF current in
 tissue (finite-volume Laplace solver), chained into a design sweep.
 
-Report: [link to PDF] · Video demonstration: [YouTube link]
+Video demonstration: https://youtu.be/fR5ziHkK4yU
 
 ## Run it
 
